@@ -99,7 +99,7 @@ initial_activities = {
         "participants": ["amelia@mergington.edu", "harper@mergington.edu"]
     },
     "Manga Maniacs": {
-        "description": "Dive into action-packed Japanese Manga adventures, follow unforgettable heroes and rivals, and share your favorite graphic-novel moments.",
+        "description": "Step into the vibrant world of Japanese Manga—discover legendary heroes, dramatic rivalries, and epic graphic-novel stories with fellow fans.",
         "schedule": "Tuesdays, 7:00 PM",
         "schedule_details": {
             "days": ["Tuesday"],
